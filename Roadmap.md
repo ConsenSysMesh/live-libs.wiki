@@ -21,10 +21,10 @@ Initial ideas for how to incentivize behavior to grow the system:
 * More tests can be registered post-release, and these authors may receive tokens (see: problems)
 * Initial excellent documentation will help the author get their ransom (see: problems)
 * After a lock-out period, token holders should be able to exchange their tokens for either
-* Someone needs to be incentivized to run the tests continually since libraries can selfdestruct or disable themselves
+* Someone needs to be incentivized to run the tests continually since libraries can `selfdestruct` or disable themselves
 * Are new versions ransomed just like the initial version?
 
 Problems to solve:
 * How to reward ongoing testing
 * How to reward ongoing documentation
-* I'd like to use a different word than "ransom" since it has negative connotations
+* I'd like to use a different word than "ransom" since it has negative connotations, and could even be triggering to some people
