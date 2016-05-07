@@ -27,4 +27,4 @@ Initial ideas for how to incentivize behavior to grow the system:
 * Are new versions ransomed just like the initial version?
 
 Problems to solve:
-* How do people write tests against code that's not released?
+* How do people write tests against code that's not released? => it is released on morden!
