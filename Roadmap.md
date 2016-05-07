@@ -24,3 +24,7 @@ Initial ideas for how to incentivize behavior to grow the system:
 * Need a way to reward documentation ... although it's unlikely that a library will be successfully "ransomed" without great documentation ... but need a way to reward ongoing documentation
 * After a lock-out period, token holders should be able to withdraw ether for their tokens
 * Someone needs to be incentivized to run the tests continually (libraries can selfdestruct or disable themselves)
+* Are new versions ransomed just like the initial version?
+
+Problems to solve:
+* How do people write tests against code that's not released?
