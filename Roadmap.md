@@ -5,7 +5,7 @@
 
 # Getting to 1.0
 
-To me, when a project runs on Ethereum, reaching version 1.0 means that its primary contract address is set permanently, and that any future modifications to its behavior will happen via other smart contracts. So, "getting to 1.0" will mean the live-libs contracts take on some of the characteristics of a [DAO](https://en.wikipedia.org/wiki/Decentralized_autonomous_organization). (Yikes) Also, it seems like the system should eat its own dog food, probably using libraries that its storing itself.
+To me, when a project runs on Ethereum, reaching version 1.0 means that its primary contract address is set permanently, and that any future modifications to its behavior will happen via other smart contracts. So, "getting to 1.0" will mean the live-libs contracts take on some of the characteristics of a [DAO](https://en.wikipedia.org/wiki/Decentralized_autonomous_organization). (Yikes) Also, it seems like the system should eat its own dog food, probably using libraries that it's storing itself.
 
 The live-libs system should be built on 3 pillars:
 * Stateless [libraries](https://github.com/ethereum/wiki/wiki/Solidity-Features#libraries-without-inheritance)
