@@ -24,7 +24,12 @@ Initial ideas for how to incentivize behavior to grow the system:
 * Someone needs to be incentivized to run the tests continually since libraries can `selfdestruct` or disable themselves
 * Are new versions ransomed just like the initial version?
 
-Problems to solve:
+### Problems to solve:
 * How to reward ongoing testing
 * How to reward ongoing documentation
-* I'd like to use a different word than "ransom" since it has negative connotations, and could even be triggering to some people
+* Use a different word than "ransom" since it has negative connotations, and could even be triggering to some people
+
+### Crazy ideas:
+* Create a protocol to allow distributed test-runners to form consensus per library's tests
+  * This allows us to have a test network that can see both morden and live networks (staging => prod)
+  * The test-runners earn tokens
