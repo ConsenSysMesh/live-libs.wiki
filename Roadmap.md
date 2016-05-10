@@ -12,3 +12,5 @@ To me, when a project runs on Ethereum, reaching version 1.0 means that its prim
 * Should there be any way for any party to update a specific version of a library?
 * How do we incorporate source code and documentation?
 * Since this is all being built on a world-wide computer with a built-in currency, are opportunities for financial incentives for contributions to the live-libs ecosystem?
+
+See also: [Crazy Ideas](https://github.com/ConsenSys/live-libs/wiki/Crazy-Ideas)
