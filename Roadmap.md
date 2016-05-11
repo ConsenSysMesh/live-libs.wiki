@@ -7,10 +7,9 @@
 
 To me, when a project runs on Ethereum, reaching version 1.0 means that its primary contract address is set permanently, and that any future modifications to its behavior will only happen via other smart contracts whose permissions are explicit. 
 
+For code to go "live" in the registry, the library must be "unlocked". The library is locked until a specific amount of ether (set by the author(s)) is paid to the live-libs contract. These funds are meant to cover the cost of the library's deployment (gas), development, testing, and documentation.
+
 ### Open questions:
 
 * Should there be any way for any party to update a specific version of a library?
 * How do we incorporate source code and documentation?
-* Since this is all being built on a world-wide computer with a built-in currency, are opportunities for financial incentives for contributions to the live-libs ecosystem?
-
-See also: [Crazy Ideas](https://github.com/ConsenSys/live-libs/wiki/Crazy-Ideas)
