@@ -1,5 +1,3 @@
-(For now, this is a bit of a brain dump. Hopefully it will become more organized over time.)
-
 > "Make no little plans; they have no magic to stir [our] blood..."
 > --Daniel Burnham
 
