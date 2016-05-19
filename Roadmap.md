@@ -11,3 +11,5 @@ To me, when a project runs on Ethereum, reaching version 1.0 means that its prim
 * How do we incorporate source code and documentation?
 * Can we store Serpent "libraries"? (does Serpent have a concept of libraries?)
 * How does blockchain sharding affect this approach to code reuse?
+
+[Blog post (draft)](https://gist.github.com/redsquirrel/0d592e9870930d70b9f6982df6bf6196)
